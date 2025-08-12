@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4efc23c64b3ded44bc9fc03d5c4c292, type: 3}
+  m_Name: Steps_Conditions
+  m_EditorClassIdentifier: 
+  isReset: 1
+  populateConditions: 1
+  conditions:
+  - description: 0
+    isSatisfied: 0
+  - description: 1
+    isSatisfied: 0
+  - description: 2
+    isSatisfied: 0
+  - description: 3
+    isSatisfied: 0
+  - description: 4
+    isSatisfied: 0
+  - description: 5
+    isSatisfied: 0
+  - description: 6
+    isSatisfied: 0
+  - description: 7
+    isSatisfied: 0
+  currentStep: 21

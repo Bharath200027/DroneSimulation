@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6355828733570722602
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6355828733570722605}
+  - component: {fileID: 6355828733570722604}
+  m_Layer: 0
+  m_Name: Vierwer3D_UIController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6355828733570722605
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6355828733570722602}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6355828733570722604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6355828733570722602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5fa3f901346a694a89d418d0bae3fed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  header: {fileID: 0}
+  description: {fileID: 0}
+  nextButton: {fileID: 0}
+  backButton: {fileID: 0}
+  nextButtonItem: {fileID: 0}
+  backButtonItem: {fileID: 0}
+  viewerParamsList:
+  - prefab: {fileID: 0}
+    Heading: 'Aircraft Frame '
+    Instruction: A Aircraft frame is the structural component that holds all the
+      necessary components of a Aircraft together. It provides a rigid structure
+      to support the motors, propellers, flight controller, battery, and other electronic
+      components. This frame is made in carbon fiber materials. Carbon fiber  frames
+      are lightweight, rigid, and durable. They offer excellent strength-to-weight
+      ratio, making them popular in high-performance drones.
+  - prefab: {fileID: 0}
+    Heading: Upper Frame
+    Instruction: "The upper frame of an FPV drone\u200B  , is the component that
+      provides structural support and houses various electronic components. It is
+      typically made of lightweight materials such as carbon fiber to maximize agility
+      and minimize weight."
+  - prefab: {fileID: 0}
+    Heading: Control unit receiver unit with antenna
+    Instruction: the receiver unit and antenna play crucial roles in establishing
+      communication between the drone and its controller or ground station. Let's
+      explore how these components work in a drone system:. The receiver unit in
+      a drone processes the incoming signals received by the antenna. It typically
+      consists of a radio receiver module, signal amplifiers, filters, demodulation
+      circuitry, and decoding capabilities.
+  - prefab: {fileID: 0}
+    Heading: 'Motor: SPEEDX2 210 5.5-2650KV'
+    Instruction: The SPEEDX2 210 5.5-2650KV is a specialized drone motor specifically
+      designed for racing drones and freestyle drones, emphasizing agility and speed
+      as key priorities.
+  - prefab: {fileID: 0}
+    Heading: 'Propeller : HQ DT90-3'
+    Instruction: The HQ DT90-3 propeller, often referred to as "props" in the drone
+      community, functions similarly to fan blades. These propellers generate a unidirectional
+      airflow, creating a corresponding force in the opposite direction.
+  - prefab: {fileID: 0}
+    Heading: DJI battery Adapter
+    Instruction: "Battery used for DJI Goggles V2 and capacity of the battery is
+      1800mAh. To charge the battery of DJI Goggles V2, you will need to use the
+      provided USB Type-C cable and connect it to a power source such as a USB charger
+      or a computer with a USB port. \u200B"
+  - prefab: {fileID: 0}
+    Heading: Battery strap
+    Instruction: Battery straps are commonly used in drone units to secure the battery
+      in place. These straps are typically made of durable and flexible materials
+      such as nylon or silicone. They are designed to be adjustable and have a fastening
+      mechanism, usually in the form of a buckle or hook-and-loop (Velcro) closure
+      system.
+  - prefab: {fileID: 0}
+    Heading: Camera, transmitter with antenna
+    Instruction: "Battery used for DJI Goggles V2 and capacity of the battery is
+      1800mAh. To charge the battery of DJI Goggles V2, you will need to use the
+      provided USB Type-C cable and connect it to a power source such as a USB charger
+      or a computer with a USB port. \u200B"
+  - prefab: {fileID: 0}
+    Heading: DJI battery
+    Instruction: "Battery used for DJI Goggles V2 and capacity of the battery is
+      1800mAh. To charge the battery of DJI Goggles V2, you will need to use the
+      provided USB Type-C cable and connect it to a power source such as a USB charger
+      or a computer with a USB port. \u200B"
+  - prefab: {fileID: 0}
+    Heading: DJI headset strap
+    Instruction: "DJI headset straps designed for their FPV goggles. These straps
+      are designed to provide a secure and comfortable fit, allowing users to wear
+      the goggles for extended periods during FPV flights.\u200B"
+  - prefab: {fileID: 0}
+    Heading: DJI goggle display
+    Instruction: "The DJI Goggle Display Unit is a device designed to provide an
+      immersive first-person view (FPV) experience for drone pilots. It is compatible
+      with select DJI drones and allows users to view a live video feed from their
+      drone's camera in real-time.\u200B"
+  - prefab: {fileID: 0}
+    Heading: Antennas
+    Instruction: "Dual-band Wi-Fi antennas receive the video feed directly from the
+      DJI drone. The built-in antennas provide a reliable connection and are designed
+      to work well within a certain range.\u200B"
+  - prefab: {fileID: 0}
+    Heading: Type C to Adapter cable
+    Instruction: "A Type C to Adapter Connector cable, also known as a Type C to
+      DC cable, is a cable that allows you to connect a battery using type C port
+      to DJI goggle display requires power input, typically a DC power input.\u200B"
+  - prefab: {fileID: 0}
+    Heading: TX12 mark ii transmitter unit
+    Instruction: "A TX12 mark ii drone transmitter unit, also known as a remote controller
+      or transmitter, is a handheld device used to control a drone or unmanned aerial
+      vehicle (UAV). The transmitter communicates wirelessly with the drone, sending
+      control commands and receiving telemetry data.\u200B"
+  - prefab: {fileID: 0}
+    Heading: "Antenna\u200B"
+    Instruction: "The antenna in a drone transmitter plays a crucial role in establishing
+      a reliable and stable communication link between the transmitter (remote controller)
+      and the drone. The antenna is responsible for transmitting the control signals
+      from the transmitter to the drone\u200B"
+  - prefab: {fileID: 0}
+    Heading: Lithium ion battery
+    Instruction: "18650 lithium-ion batteries are a popular type of rechargeable
+      battery commonly used in a wide range of robotics application. The name \"18650\"
+      refers to the battery's dimensions, with \"18\" representing the diameter in
+      millimeters and \"65\" representing the height in millimeters. The \"0\" indicates
+      it has a cylindrical shape.\u200B"
+  - prefab: {fileID: 0}
+    Heading: Battery holder
+    Instruction: "This type of battery holder features slots or compartments to securely
+      hold two 18650 lithium-ion batteries.\u200B"
+  panelArray:
+  - {fileID: 0}
+  - {fileID: 0}
+  buttons3D:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}

@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5657975213990027667
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5657975213990027666}
+  - component: {fileID: 5657975213990027661}
+  m_Layer: 0
+  m_Name: VoiceController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5657975213990027666
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5657975213990027667}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8508546258431070099}
+  - {fileID: 9205988014004579048}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5657975213990027661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5657975213990027667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f54ce99cd98884e409aaae3f4e4222fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _speaker: {fileID: 9205988014004579051}
+  textToSpeakMain: Hello all, Good Afternoon, Friday, Aug 4th, 2023, We have an iteration
+    review planned from 5.30pm to 7.15pm. Kindly upload the content to be presented
+    in the meeting in the respective office folders. ie, Work to be presented by
+    creative office to be uploaded in the "Technology_Creative office" folder, Work
+    to be presented by software office to be uploaded in the "Technology_Software
+    office" folder.
+  textToTalk: []
+  currentTextCount: 0
+  allowToSpeak: 0
+--- !u!1001 &5657975213236937567
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 5657975213990027666}
+    m_Modifications:
+    - target: {fileID: 4076118058915114185, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_Name
+      value: TTS
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4076118058915114191, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+      propertyPath: RequestSettings.configuration
+      value: 
+      objectReference: {fileID: 11400000, guid: 4fe67f16c6fc9f244bddbf3388ef3cf4, type: 2}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+--- !u!4 &8508546258431070099 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4076118058915114188, guid: 884c8fb6c623c934ea5a9f8c94797bf7, type: 3}
+  m_PrefabInstance: {fileID: 5657975213236937567}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5657975214058641908
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 5657975213990027666}
+    m_Modifications:
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419422, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: m_Name
+      value: TTSSpeaker
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 5657975213990027661}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnFinishSpeaking
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: VoiceController1, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+      propertyPath: _events.OnFinishedSpeaking.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+--- !u!4 &9205988014004579048 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3550832292187419420, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+  m_PrefabInstance: {fileID: 5657975214058641908}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9205988014004579051 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3550832292187419423, guid: fefd7880c05a48d4bbb751671293a593, type: 3}
+  m_PrefabInstance: {fileID: 5657975214058641908}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b15403450229c3a4b8455a61d6143a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

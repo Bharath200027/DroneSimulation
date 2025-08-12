@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12abe63cd89d7ee4880d5de9d4c4f8f3, type: 3}
+  m_Name: _Instructions
+  m_EditorClassIdentifier: 
+  phrases:
+  - value:
+      title: Assembling the battery unit to the drone
+      description: "Insert the Intelligent Flight Battery into the provided battery
+        holder and strap it into position.\u200B"
+  - value:
+      title: Connection of the battery
+      description: "Connect the female xt60 connector from battery to the provided
+        xt60 male connector in drone unit\u200B"
+  - value:
+      title: Powering on the drone
+      description: "Once when you power on the drone you get a beep sound\_"
+  - value:
+      title: Cable Connection
+      description: "Connect the mains cable connector to universal charger DC in 
+        from adapter end.\u200B"
+  - value:
+      title: "Charge the drone battery using Universal charger \u200B"
+      description: "Once when you plugged to DC the display will turn ON. Now connect
+        battery connector to the battery.\u200B"
+  - value:
+      title: DC in the display will turn ON
+      description: "Once when you plugged to DC in the display will turn ON. Now
+        connect battery connector to battery.\u200B"
+  - value:
+      title: Total battery voltage 15.2V
+      description: "Once when you connect the battery connector, we can see the total
+        battery voltage 15.2 Volts when it fully charged\u200B. Click on next to
+        continue."
+  - value:
+      title: Individual battery status
+      description: "To see the individual battery voltage we need to connect the
+        balance connectors staring from black to red from bottom. There are 4 batteries
+        cells connected sandwiched in this lithium polymer battery unit. \u200B"
+  - value:
+      title: "Preparing the Goggle V2\u200B"
+      description: "Install the four antennas to the mounting holes on the front
+        of the goggles.\u200B"
+  - value:
+      title: "Preparing the Goggle V2\u200B"
+      description: Fix the Antenna 0 transmiter,Antenna 1 transmiter,Antenna 2 reciever,Antenna
+        3 reciever to the highlighted areas
+  - value:
+      title: 'Insert the Class 10 microSD card '
+      description: "Insert the Class 10 microSD card (32GB or above) place the microSD
+        card to DJI goggles V2 headset to provided slot for recording. We are using
+        microSD card for storing the captured images and videos from FPV drone device\u200B"
+  - value:
+      title: "Connect the power port of the goggles to the goggle's battery. \u200B"
+      description: "Use the included power cable to connect the power port of the
+        goggles to the goggle's battery. \u200B"
+  - value:
+      title: "To power the goggles on.\u200B"
+      description: "Press the power button once, then press again and hold for two
+        seconds to power the goggles on.\u200B"
+  - value:
+      title: "Preparing the Goggle V2\u200B"
+      description: "Let us now understand the DJI goggle display menus and options\u200B"
+  - value:
+      title: Procedure to setup the remote-control device
+      description: "Install the given antenna to the mounting hole\u200B"
+  - value:
+      title: Battery Connection
+      description: "Fix the 2 battery cells to the provided place in holder and place
+        the  holder back to the same position\u200B"
+  - value:
+      title: Battery wire connection
+      description: "connect the battery holder female pins to the male connector
+        of control unit.\u200B"
+  - value:
+      title: Place battery holder back to controller
+      description: "Place the  holder back to the highlighted position\u200B"
+  - value:
+      title: "Close battery cover\u200B"
+      description: "Close the battery back cover\u200B"
+  - value:
+      title: Turning on the controller
+      description: "Similarly, lets go ahead to power up the device by pressing the
+        power button holding until we get 4 dots on the screen\u200B"
+  - value:
+      title: Turning on the controller
+      description: " long press the power button once batteries are fixed\u200B"
+  - value:
+      title: Throttle warning
+      description: "If you see \u201CThrottle warning\u201D when you power up the
+        device lower the throttle all the way down to clear the warning\u200B"
+  - value:
+      title: Switch warning
+      description: "If you see \u201CSwitch warning\u201D flip all four switches
+        to the farthest position forward or away from you to clear the warning\u200B"
+  - value:
+      title: Device is ready
+      description: "Now you can see that the power LED is turned to green means there
+        are no warning message and device is set.\u200B"
+  - value:
+      title: Press SYS button
+      description: Press the SYS button once
+  - value:
+      title: "Calibration \u200B"
+      description: " Press Page  button twice to select the calibration option \u200B"
+  - value:
+      title: Calibration
+      description: "Press menu wheel once's to select the calibration option\u200B"
+  - value:
+      title: Calibration
+      description: "Again, press the menu wheel button to calibrate the joysticks\u200B"
+  - value:
+      title: Calibration
+      description: "Move both the joystick to calibrate\u200B"
+  - value:
+      title: Completed
+      description: Click on the power button to exit current module.
+  - value:
+      title: ----------------Submarine------------------
+      description: Submarine
+  - value:
+      title: ----------------Submarine------------------
+      description: Submarine
+  - value:
+      title: Place battery
+      description: Slowly install the battery compartment along the chute under the
+        fuselage. Use battery pull ring, carefully to handle the battery compartment
+  - value:
+      title: Tighten the knobs
+      description: "Rotate the knobs located on both sides of the fuselage by 90\xB0
+        in order to align them with the shallow card slot"
+  - value:
+      title: Attach battery holder
+      description: Pick up the battery holder and attach it to the highlighted area
+  - value:
+      title: Fix battery holder
+      description: Now pull the battery holder down and lock it
+  - value:
+      title: Safety button lock
+      description: "Press down firmly on the chute of the locking assembly. When
+        you hear a \u201Cclick\u201D sound, the buckle is snapped into place properly,
+        then the installation is complete. \u200B"
+  - value:
+      title: Insert SD card
+      description: "Grab the SD Card and place it to the SD card socket. After placing
+        the microSD card, press it to ensure it is properly secured.\u200B"
+  - value:
+      title: Place the cap
+      description: After placing the SD card, place the cap on top of it
+  - value:
+      title: Rotate the cap to close
+      description: Rotate the memory card cap clockwise to seal it and prevent water
+        from entering inside. This seamless action ensures the completion of the
+        procedure.
+  - value:
+      title: Connect tether to controller
+      description: "Insert one end of the tether connector into the remote controller
+        connector socket. After inserting the connector, a safety screw is tightened
+        to ensure the plug is locked\u200B"
+  - value:
+      title: Connect tether to submarine drone
+      description: 'Insert the other end of the tether connector into the drone socket. '
+  - value:
+      title: Power on
+      description: "To power on the device, simply slide the switch towards the right,
+        activating its functionality and initiating the startup process.\u200B"
+  - value:
+      title: Gesture back button
+      description: Now click on the gesture back button. The blue light is always
+        on when the ROV is unlocked and is in a non-horizontal position. No lights
+        are turned on when it is locked.
+  - value:
+      title: Rotate the safety buckle
+      description: "Now rotate the safety buckle in the clockwise direction. It helps
+        in preventing the remote control from accidentally falling and minimizing
+        the risk of loss or damage.\u200B"
+  - value:
+      title: LED control button
+      description: Now click on the LED control button to control the amount of light.

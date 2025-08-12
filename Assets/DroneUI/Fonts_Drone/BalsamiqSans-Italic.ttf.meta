@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: dd15ec75cb3eeda42b91eb75e63ce0be
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Balsamiq Sans
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a3caf07ee989c184cb40e4c19a45c448, type: 3}
+  - {fileID: 12800000, guid: 87989a84891a2944cb03f5463fa30b40, type: 3}
+  - {fileID: 12800000, guid: d12b55d3089f2fb47ad87b212f7e090e, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

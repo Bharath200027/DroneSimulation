@@ -1,0 +1,56 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class RotateWithKnob : MonoBehaviour
+{
+    public float inputMinSlideVal, inputMaxSlideVal, outputMinPR, outputMaxPR;
+
+    public Transform kbnob;
+
+    public axis AxisOfRotation;
+    public enum axis
+    {
+        x_axis,
+        y_axis,
+        z_axis
+    }
+    private void Update()
+    {
+        if(kbnob)
+        {
+            MapValue(kbnob.transform.localEulerAngles.y);
+        }
+    }
+    public void MapValue(float sliderValue)
+    {
+        print("input Value knob :" + sliderValue);
+        // Ensure the input value is clamped within the input range.
+        sliderValue = Mathf.Clamp(sliderValue, inputMinSlideVal, inputMaxSlideVal);
+
+        // Calculate the ratio of how far the input value is between the input range.
+        float inputRange = inputMaxSlideVal - inputMinSlideVal;
+        float outputRange = outputMaxPR - outputMinPR;
+        float ratio = (sliderValue - inputMinSlideVal) / inputRange;
+
+        // Map the ratio to the output range and return the result.
+        float mappedValue = (ratio * outputRange) + outputMinPR;
+        Vector3 locaAng;
+
+        if(AxisOfRotation==axis.x_axis)
+        {
+            locaAng = new Vector3(mappedValue, transform.localEulerAngles.y, transform.localEulerAngles.z);
+        }
+        else if (AxisOfRotation == axis.y_axis)
+        {
+            locaAng = new Vector3( transform.localEulerAngles.x, mappedValue, transform.localEulerAngles.z);
+        }
+        else
+        {
+            locaAng = new Vector3(transform.localEulerAngles.x, transform.localEulerAngles.y, mappedValue);
+        }
+        //return mappedValue;
+        transform.localEulerAngles =locaAng;// new Vector3(mappedValue, 0, 0);
+        print("Rotate Angle knob:" + mappedValue);
+    }
+}

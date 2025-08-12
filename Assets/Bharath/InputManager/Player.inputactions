@@ -1,0 +1,94 @@
+{
+    "name": "Player",
+    "maps": [
+        {
+            "name": "Oculus Controls",
+            "id": "02bd53dc-e60f-41c9-91b7-b759e636d6d4",
+            "actions": [
+                {
+                    "name": "Pitch(Left)",
+                    "type": "Button",
+                    "id": "13ac85ec-67a5-4a5a-87cd-c74a8ebc4663",
+                    "expectedControlType": "Button",
+                    "processors": "Clamp(max=90)",
+                    "interactions": "Press",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Pitch(Right)",
+                    "type": "Button",
+                    "id": "a86075a0-e316-4f08-9538-9e00c3800250",
+                    "expectedControlType": "Button",
+                    "processors": "Clamp(max=90)",
+                    "interactions": "Press",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Roll(Left)",
+                    "type": "Button",
+                    "id": "926f0cdd-623f-464b-a2dc-27deb6b984fc",
+                    "expectedControlType": "Button",
+                    "processors": "Clamp(max=90)",
+                    "interactions": "Press",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Roll(Right)",
+                    "type": "Button",
+                    "id": "23e99776-6265-41e2-bd51-98a590f8a42d",
+                    "expectedControlType": "Button",
+                    "processors": "Clamp(max=90)",
+                    "interactions": "Press",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c0461ae3-0b9e-46ea-b468-c27bd57357f0",
+                    "path": "<OculusTouchController>{LeftHand}/primaryButton",
+                    "interactions": "Press",
+                    "processors": "Clamp(max=90)",
+                    "groups": "",
+                    "action": "Pitch(Left)",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "31cedd0a-6e49-4414-92a3-894b5f6852d0",
+                    "path": "<OculusTouchController>{LeftHand}/secondaryButton",
+                    "interactions": "Press",
+                    "processors": "Clamp(max=90)",
+                    "groups": "",
+                    "action": "Pitch(Right)",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c18e9149-91ea-44d2-b565-fd8448908779",
+                    "path": "<OculusTouchController>{RightHand}/primaryButton",
+                    "interactions": "Press",
+                    "processors": "Clamp(max=90)",
+                    "groups": "",
+                    "action": "Roll(Left)",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "72526cb2-9ef3-48dd-96e6-177a6c784274",
+                    "path": "<OculusTouchController>{RightHand}/secondaryButton",
+                    "interactions": "Press",
+                    "processors": "Clamp(max=90)",
+                    "groups": "",
+                    "action": "Roll(Right)",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
